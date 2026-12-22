@@ -2,7 +2,7 @@
 layout: page
 title: Patents
 permalink: /patents/
-order: 4
+order: 3
 ---
 
 The years below refer to the original priority year. Related US grants and published applications are listed together.
