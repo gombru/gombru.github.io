@@ -2,7 +2,7 @@
 layout: page
 title: Publications
 permalink: /publications/
-order: 3
+order: 2
 ---
 
 ### Learning Users’ Preferred Visual Styles in an Image Marketplace   
