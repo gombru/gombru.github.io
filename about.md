@@ -101,7 +101,7 @@ Universitat Autònoma de Barcelona. Master's thesis on scene text detection in s
 **2010–2014 · Bachelor's Degree in Telecommunications Engineering**  
 [ETSETB](https://telecos.upc.edu/ca), Universitat Politècnica de Catalunya. Specialised in Audiovisual Systems.
 
-### Research & Development
+### Areas of Expertise
 
 **Agentic Workflows**  
 At Shutterstock, I've worked on a fully agentic dataset curation system. Starting from a natural-language request describing the data a customer needs, agents use specialised skills to plan and execute the curation process, from the initial query to the final dataset. They combine lexical and semantic search through hybrid retrieval, use retrieval-augmented generation (RAG) to match concepts from user requests to available metadata features, select and evaluate candidate data, and automatically calibrate semantic similarity thresholds. Vision-language models (VLMs) and decision models help assess dataset quality and relevance, allowing the system to iterate and balance precision and the amount of data delivered according to the customer's requirements.
@@ -113,7 +113,7 @@ I've also developed two personal projects entirely through agentic workflows, in
 - **[Five Cents](https://fivecents.app/)** (Project website) is an app for personalised, on-demand podcasts. Specialised agents interpret user intent, research the topic, write scripts and evaluate their factual grounding, structure and clarity before audio generation. Listener profiles, previous episodes and listening behaviour guide personalisation and interactive continuations. A feedback-driven optimisation loop uses listening signals and agent evaluations to refine versioned prompts, regenerate representative scripts and validate improvements. [How Five Cents works](https://fivecents.app/en/about) (Project overview).
 - **[World Coworkings](https://worldcoworkings.com/)** (Project website) is a global coworking space directory. Automated agentic workflows research and update the directory's information about coworking spaces and remote-work destinations.
 
-**Multimodal Dataset Curation and Multimedia Retrieval**  
+**Dataset Curation and Multimodal Retrieval**  
 I work on large-scale dataset curation for AI training, fine-tuning and evaluation across images, video and audio. I've developed systems to extract and enrich metadata, generate modality-specific and multimodal embeddings, and retrieve relevant content using semantic similarity. I use VLMs to understand visual content and extract structured metadata from images and videos, and language and audio models to process textual and audio information. We combine lexical and semantic retrieval in hybrid search systems, enabling precise queries over both structured metadata and the semantic content of multimedia assets. My work also involves dataset scoring, clustering, sampling and balancing to improve quality, diversity and coverage.
 
 This builds on my PhD research on self-supervised learning of joint image-text embeddings for semantic retrieval, classification and tagging.
@@ -187,9 +187,9 @@ I developed Five Cents, an app that turns questions, news and travel destination
 
 <div class="imgcap" style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px; align-items:flex-start;">
   <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/04-prompt.png?v=20260902-about-v2" alt="Creating a personalised podcast in Five Cents" style="display:block; width:100%; height:auto; border:0;"></a>
+  <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/about-continuity.png?v=20260902-about-v3" alt="Podcast player with interactive continuations in Five Cents" style="display:block; width:100%; height:auto; border:0;"></a>
   <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/about-weekly.png?v=20260902-about-v3" alt="Weekly topics and news in Five Cents" style="display:block; width:100%; height:auto; border:0;"></a>
   <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/about-travel-player.png?v=20260902-about-v5" alt="Travel guide and interactive Sri Lanka route in Five Cents" style="display:block; width:100%; height:auto; border:0;"></a>
-  <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/about-continuity.png?v=20260902-about-v3" alt="Podcast player with interactive continuations in Five Cents" style="display:block; width:100%; height:auto; border:0;"></a>
 </div>
 
 **[World Coworkings](https://worldcoworkings.com/) · A directory for remote workers**  
@@ -203,8 +203,8 @@ I'm building a directory to help people discover coworking spaces around the wor
 I built an Android app that identifies 24 species of mushrooms from photos using a CNN running locally on the phone.
 
 <div class="imgcap">
-  <a href="https://gombru.github.io/2017/08/16/setamind/"><img src="/assets/setamind/setamind.png" alt="SetaMind Android app" style="max-width:100%; width:380px; height:auto;"></a>
+  <a href="https://gombru.github.io/2017/08/16/setamind/"><img src="/assets/setamind/setamind.png" alt="SetaMind Android app" style="width:100%; max-width:760px; height:auto;"></a>
 </div>
 
 **[Blog](https://gombru.github.io/)**  
-I write about my research, personal experiments and machine learning concepts. My articles on [Cross-Entropy Loss](https://gombru.github.io/2018/05/23/cross_entropy_loss/) and [Ranking Loss](https://gombru.github.io/2019/04/03/ranking_loss/) have been cited in tutorials, and the cross-entropy article has been featured in courses by [fast.ai](https://www.fast.ai/) and [DeepLearning.AI](https://www.deeplearning.ai/).
+I write about my research, personal experiments and machine learning concepts. My articles on [Cross-Entropy Loss](https://gombru.github.io/2018/05/23/cross_entropy_loss/) and [Ranking Loss](https://gombru.github.io/2019/04/03/ranking_loss/) receive around **10,000 views per month combined**, have been cited in tutorials, and the cross-entropy article has been featured in courses by [fast.ai](https://www.fast.ai/) and [DeepLearning.AI](https://www.deeplearning.ai/).
