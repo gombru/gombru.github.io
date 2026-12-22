@@ -54,7 +54,7 @@ A robotic system, consisting on a drone with several cameras and sensors, is des
 </div>
 
 ### Selective Style Transfer for Text
-**Raul Gomez**\*, Ali Furkan Biten\*, Lluis Gomez, Jaume Gibert, Marçal Rusiñol, Dismosthenis Karatzas.  
+**Raul Gomez**\*, Ali Furkan Biten\*, Lluis Gomez, Jaume Gibert, Marçal Rusiñol, Dimosthenis Karatzas.  
 ICDAR, 2019. [[PDF](https://arxiv.org/abs/1906.01466)]  [[Poster](https://docs.google.com/presentation/d/13R3_hXrxKiOwRtfIB0g_0Pr20sHLIwwW11GrZi__O6E/edit?usp=sharing)]
 
 A selective style transfer model is trained to learn text styles and transfer them to text instances found in images. Experiments in different text domains (scene text, machine printed text and handwritten text) show the potential of text style transfer in different applications.
@@ -63,8 +63,8 @@ A selective style transfer model is trained to learn text styles and transfer th
 </div>
 
 ### Self-Supervised Learning from Web Data for Multimodal Retrieval
-**Raul Gomez**, Lluis Gomez, Jaume Gibert, Dismosthenis Karatzas.  
-Book Chapter submitted to Multi-Modal Scene Understanding. [[PDF](https://arxiv.org/abs/1901.02004)] 
+**Raul Gomez**, Lluis Gomez, Jaume Gibert, Dimosthenis Karatzas.  
+Book chapter in *Multimodal Scene Understanding: Algorithms, Applications and Deep Learning*, 2019, pp. 279–306. [[Publisher](https://doi.org/10.1016/B978-0-12-817358-9.00015-9)] [[PDF](https://arxiv.org/abs/1901.02004)] 
 
 An extended version of the ECCVW article linked below containing extra experiments, qualitative results and a deeper analysis.
 <div class="imgcap">
@@ -72,7 +72,7 @@ An extended version of the ECCVW article linked below containing extra experimen
 </div>
 
 ### Learning to Learn from Web Data through Deep Semantic Embeddings
-**Raul Gomez**, Lluis Gomez, Jaume Gibert, Dismosthenis Karatzas.  
+**Raul Gomez**, Lluis Gomez, Jaume Gibert, Dimosthenis Karatzas.  
 ECCV MULA workshop (Oral), 2018. [[PDF](https://arxiv.org/abs/1808.06368)]  [[Slides](https://docs.google.com/presentation/d/10JJCGCN96-f5Rt20db3TYiJsMavFD2ebHNJ91X8ov7I/edit?usp=sharing)] [[Poster](https://docs.google.com/presentation/d/1oDGuzbw2x7uShMcc4ExqonRdRF7Rx4vcZmVaAwNrdpU/edit?usp=sharing)]  
 
 A performance comparison between different text embeddings for self-supervised learning from images and associated text in an image retrieval by text setup.
@@ -81,7 +81,7 @@ A performance comparison between different text embeddings for self-supervised l
 </div>
 
 ### Learning from Barcelona Instagram data what Locals and Tourists post about its Neighbourhoods
-**Raul Gomez**, Lluis Gomez, Jaume Gibert, Dismosthenis Karatzas.  
+**Raul Gomez**, Lluis Gomez, Jaume Gibert, Dimosthenis Karatzas.  
 ECCV MULA workshop, 2018. [[PDF](https://arxiv.org/abs/1808.06369)] [[Poster](https://docs.google.com/presentation/d/18p-LwU2EcEIizNus5XX-uW_U72sD6FASSrtxDqH6i_s/edit?usp=sharing)]
 
 Learning relations between text, images and Barcelona neighbourhoods to study the differences between locals and tourists in social media publications and their relations with the different neighbourhoods.
@@ -90,7 +90,7 @@ Learning relations between text, images and Barcelona neighbourhoods to study th
 </div>
 
 ### TextTopicNet - Self-Supervised Learning of Visual Features Through Embedding Images on Semantic Text Spaces
-Yash Patel, Lluis Gomez, **Raul Gomez**, Marçal Rusiñol, Dismosthenis Karatzas and CV Jawahar.   
+Yash Patel, Lluis Gomez, **Raul Gomez**, Marçal Rusiñol, Dimosthenis Karatzas and CV Jawahar.   
 arXiv preprint arXiv:1807.02110, 2018. [[PDF](https://arxiv.org/abs/1807.02110)]  
 
 This work proposes a self-supervised method to learn competitive visual features from wikipedia articles and its associated images.   
@@ -99,7 +99,7 @@ This work proposes a self-supervised method to learn competitive visual features
 </div>
 
 ### ICDAR2017 Robust Reading Challenge on COCO-Text
-**Raul Gomez**, Baoguang Shi, Lluis Gomez, Lukas Numann, Andreas Veit, Jiri Matas, Serge Belongie and Dismosthenis Karatzas.   
+**Raul Gomez**, Baoguang Shi, Lluis Gomez, Lukas Numann, Andreas Veit, Jiri Matas, Serge Belongie and Dimosthenis Karatzas.   
 ICDAR, 2017. [[PDF](http://ieeexplore.ieee.org/abstract/document/8270165/)]  
 
 I organized the ICDAR 2017 competition on COCO-Text within the [Robust Reading Competition framework](http://rrc.cvc.uab.es/?ch=5&com=evaluation&task=1&gtv=1) and wrote this competition report. Tasks were text localization, cropped words recognition and end to end. Though the competition is over, the platform is still open for submissions.   
@@ -124,4 +124,3 @@ This came out from my MS's thesis. It's about how to use a text detection FCN to
 <div class="imgcap">
 <img src="/assets/publications/fcn.gif" height="180">
 </div>
-
