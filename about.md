@@ -104,7 +104,7 @@ Universitat Autònoma de Barcelona. Master's thesis on scene text detection in s
 ### Research & Development
 
 **Agentic Workflows**  
-At Shutterstock, I've worked on a fully agentic dataset curation system. Starting from a natural-language request describing the data a customer needs, agents use specialised skills to plan and execute the curation process, from the initial query to the final dataset. They combine lexical and semantic search through hybrid retrieval, select and evaluate candidate data, and automatically calibrate semantic similarity thresholds. Vision-language models (VLMs) and decision models help assess dataset quality and relevance, allowing the system to iterate and balance precision and the amount of data delivered according to the customer's requirements.
+At Shutterstock, I've worked on a fully agentic dataset curation system. Starting from a natural-language request describing the data a customer needs, agents use specialised skills to plan and execute the curation process, from the initial query to the final dataset. They combine lexical and semantic search through hybrid retrieval, use retrieval-augmented generation (RAG) to match concepts from user requests to available metadata features, select and evaluate candidate data, and automatically calibrate semantic similarity thresholds. Vision-language models (VLMs) and decision models help assess dataset quality and relevance, allowing the system to iterate and balance precision and the amount of data delivered according to the customer's requirements.
 
 I've also developed two personal projects entirely through agentic workflows, integrating autonomous workflows into the products themselves.
 
@@ -144,9 +144,9 @@ My earlier research in image generation explored GANs, neural style transfer and
 - [Selective Text Style Transfer (ICDAR 2019)](https://gombru.github.io/2019/05/14/text_style_transfer/)
 
 **Recommender Systems**  
-At Shutterstock, I developed a model router that acts as a recommender system for image generation models, selecting the most suitable model for a given generation request.
+At Shutterstock, I developed a model router that acts as a recommender system for image generation models, selecting the most suitable model for a given generation request. I explored contextual bandits for learning routing strategies from user interactions and used A/B testing to evaluate their impact.
 
-Previously, I led the development of recommender systems for content personalisation and built the data, model training and evaluation infrastructure from scratch, processing hundreds of millions of data points to serve recommendations to hundreds of thousands of users. Two of the models I developed are **StyleRanker**, which learns a user's long-term visual style preferences to personalise search results across different creative projects, and **ContributorRanker**, which learns affinities between users and content contributors to make recommendations more relevant and diverse. I iterated on model development through A/B testing, with applications in personalised search and marketing.
+Previously, I led the development of recommender systems for content personalisation and built the data, model training and evaluation infrastructure from scratch, processing hundreds of millions of data points to serve recommendations to hundreds of thousands of users. Two of the models I developed are **StyleRanker**, which learns a user's long-term visual style preferences to personalise search results across different creative projects, and **ContributorRanker**, which learns affinities between users and content contributors to make recommendations more relevant and diverse. I designed and ran A/B tests to measure the impact of recommendations and guide model improvements, with applications in personalised search and marketing.
 
 - [Learning Users’ Preferred Visual Styles in an Image Marketplace (ACM RecSys 2022)](https://doi.org/10.1145/3523227.3547382)
 - [StyleRanker: blog post, paper and presentation](https://gombru.github.io/2022/06/25/visual_styles_recsys/)
@@ -155,7 +155,7 @@ Previously, I led the development of recommender systems for content personalisa
 - [User-Contributor Ranking and Matching in a Content Marketplace (ContributorRanker patent application)](https://patents.google.com/patent/US20240394730A1/en)
 
 **Content Moderation and Responsible AI**  
-I've worked on AI-based content moderation at Shutterstock, using vision-language models, language models and decision models to evaluate visual and textual content and support moderation decisions. My work in responsible generative AI also includes training image generation models with moderation labels to control the characteristics of their outputs, and developing methods to mitigate sensitive biases through balanced sampling, weighted training and dataset refinement.
+I've worked on AI-based content moderation at Shutterstock, using vision-language models, language models and decision models to evaluate visual and textual content and support moderation decisions. I also worked on detecting AI-generated content in both images and videos. My work in responsible generative AI also includes training image generation models with moderation labels to control the characteristics of their outputs, and developing methods to mitigate sensitive biases through balanced sampling, weighted training and dataset refinement.
 
 During my PhD, I researched multimodal hate speech detection, jointly analysing images and text, and helped create the MMHS150K dataset.
 
@@ -165,7 +165,7 @@ During my PhD, I researched multimodal hate speech detection, jointly analysing 
 - [Exploring Hate Speech Detection in Multimodal Publications (WACV 2020)](https://gombru.github.io/2019/10/09/MMHS/)
 
 **Computer Vision and Video Understanding**  
-At Shutterstock, I've worked on video scene segmentation, object detection and object grouping, as well as image classification and tagging. At Huawei, I researched video action recognition and human behaviour analysis, training deep video models on large-scale datasets and computing clusters. During my PhD and at Eurecat and the Computer Vision Center, I connected academic research with practical applications, including a car detector embedded in a parking camera, face and hair segmentation for embedded devices, scene text understanding and the detection of defects in sewers for an automated inspection robot.
+At Shutterstock, I've worked on video scene segmentation, object detection and object grouping, as well as image classification and tagging. Other projects include duplicate image detection, photo shoot grouping and recognising instances of the same object across different images. At Huawei, I researched video action recognition and human behaviour analysis, training deep video models on large-scale datasets and computing clusters. During my PhD and at Eurecat and the Computer Vision Center, I connected academic research with practical applications, including a car detector embedded in a parking camera, face and hair segmentation for embedded devices, scene text understanding and the detection of defects in sewers for an automated inspection robot.
 
 - [FCN for Face and Hair Segmentation](https://gombru.github.io/2018/01/08/face_hair_segmentation/)
 - [TextFCN](https://github.com/gombru/TextFCN)
