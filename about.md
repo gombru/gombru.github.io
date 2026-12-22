@@ -103,54 +103,76 @@ Universitat Autònoma de Barcelona. Master's thesis on scene text detection in s
 
 ### Research & Development
 
-**Dataset Curation and Model Evaluation**  
-I work on large-scale multimodal dataset curation for AI training, fine-tuning and evaluation. I develop automated and agentic workflows for filtering, scoring, balancing and enriching training data, using signals from real-world user engagement and vision-language models.
+**Agentic Workflows**  
+At Shutterstock, I've worked on a fully agentic dataset curation system. Starting from a natural-language request describing the data a customer needs, agents use specialised skills to plan and execute the curation process, from the initial query to the final dataset. They combine lexical and semantic search through hybrid retrieval, select and evaluate candidate data, and automatically calibrate semantic similarity thresholds. Vision-language models (VLMs) and decision models help assess dataset quality and relevance, allowing the system to iterate and balance precision and the amount of data delivered according to the customer's requirements.
 
-- [How Dataset Quality and Caption Richness Shape Fine-Tuned Text-to-Image Models](https://gombru.github.io/2025/06/25/text-to-image/)
+I've also developed two personal projects entirely through agentic workflows, integrating autonomous workflows into the products themselves.
+
+- **[Five Cents](https://fivecents.app/)** is an app for personalised, on-demand podcasts. Specialised agents interpret user intent, research the topic, write scripts and evaluate their factual grounding, structure and clarity before audio generation. Listener profiles, previous episodes and listening behaviour guide personalisation and interactive continuations. A feedback-driven optimisation loop uses listening signals and agent evaluations to refine versioned prompts, regenerate representative scripts and validate improvements. [How Five Cents works](https://fivecents.app/en/about).
+- **[World Coworkings](https://worldcoworkings.com/)** is a global coworking space directory. Automated agentic workflows research and update the directory's information about coworking spaces and remote-work destinations.
+
+Related product: [Shutterstock AI Data Platform](https://www.shutterstock.com/press/Shutterstock-Builds-on-Leadership-i4BBd).
+
+**Multimodal Dataset Curation and Multimedia Retrieval**  
+I work on large-scale dataset curation for AI training, fine-tuning and evaluation across images, video and audio. I've developed systems to extract and enrich metadata, generate modality-specific and multimodal embeddings, and retrieve relevant content using semantic similarity. I use VLMs to understand visual content and extract structured metadata from images and videos, and language and audio models to process textual and audio information. We combine lexical and semantic retrieval in hybrid search systems, enabling precise queries over both structured metadata and the semantic content of multimedia assets. My work also involves dataset scoring, clustering, sampling and balancing to improve quality, diversity and coverage.
+
+This builds on my PhD research on self-supervised learning of joint image-text embeddings for semantic retrieval, classification and tagging.
+
+- [Smarter Genre Prediction Through Semantic Embeddings and Hierarchical Taxonomies](https://www.shutterstock.com/blog/music-genre-prediction)
+- [How Dataset Quality and Caption Richness Shape Fine-Tuned Text-to-Image Models](https://www.shutterstock.com/blog/dataset-quality-caption-richness-text-to-image-models)
 - [Balanced Generative Image Model Training (Dataset Refinement)](https://patents.google.com/patent/US20260127852A1/en)
-
-**Image Generation and Model Routing**  
-I have trained text-to-image models from scratch, deployed them to production and developed a recommender system that routes requests across image generation models. My earlier research explored generative models for image-to-image translation and style transfer.
-
-- [Image Generation with Learned Supervision](https://patents.google.com/patent/US20250218061A1/en)
-- [Conditioned Image Generation](https://patents.google.com/patent/US20260112072A1/en)
-- [Retrieval-Guided Unsupervised Multi-Domain Image-to-Image Translation](https://gombru.github.io/2020/08/20/retrieval_guided_I2I/)
-- [Selective Text Style Transfer](https://gombru.github.io/2019/05/14/text_style_transfer/)
-
-**Content Moderation and Responsible AI**  
-I've worked on AI-based image content moderation, techniques to control the characteristics of generated images and methods to mitigate sensitive biases in image generation. During my PhD I also researched multimodal hate speech detection and helped create the MMHS150K dataset.
-
-- [Moderated Generative Image Model Training](https://patents.google.com/patent/US12711672B2/en)
-- [Balanced Generative Image Model Training (Debiasing)](https://patents.google.com/patent/US12106548B1/en)
-- [Exploring Hate Speech Detection in Multimodal Publications](https://gombru.github.io/2019/10/09/MMHS/)
-
-**Recommender Systems**  
-I've built recommendation models and the infrastructure to train, evaluate and deploy them at scale, using A/B tests to measure their impact. I am particularly interested in learning preferences that persist across users' changing creative projects.
-
-- [Learning Users’ Preferred Visual Styles in an Image Marketplace (ACM RecSys 2022)](https://gombru.github.io/2022/06/25/visual_styles_recsys/)
-- [Building Content Personalization at Shutterstock](https://www.shutterstock.com/blog/data-science-building-content-personalization)
-- [User-Contributor Ranking and Matching in a Content Marketplace](https://patents.google.com/patent/US20240394730A1/en)
-
-**Multimodal Search, Embeddings and Metadata**  
-I've worked on image-text embeddings for retrieval and classification since my PhD, and more recently on hybrid search and VLM-based information extraction and metadata enrichment for multimodal datasets.
-
-- [Learning to Learn from Web Data through Deep Semantic Embeddings](https://gombru.github.io/2018/08/01/learning_from_web_data/)
+- [Learning to Learn from Web Data through Deep Semantic Embeddings (ECCV workshop 2018)](https://gombru.github.io/2018/08/01/learning_from_web_data/)
 - [Location Sensitive Image Retrieval and Tagging (ECCV 2020)](https://gombru.github.io/2020/06/03/LocSens/)
 - [Face Image Retrieval with Modified Attributes](https://gombru.github.io/2020/01/23/face_attributes_retrieval/)
-- [Smarter Genre Prediction Through Semantic Embeddings and Hierarchical Taxonomies](https://gombru.github.io/2026/08/12/music-genres/)
 
 <div class="imgcap">
   <img src="/assets/about/retrieval_2.png" alt="Example of multimodal image retrieval" style="height:160px; max-width:100%; object-fit:contain;">
   <img src="/assets/about/retrieval_1.png" alt="Image retrieval using textual queries" style="height:160px; max-width:100%; object-fit:contain;">
 </div>
 
+**Image Generation**  
+I led image generation R&D at Shutterstock, training Stable Diffusion from scratch using Shutterstock's library of 600M images and deploying text-to-image models to production. We improved model performance through engagement-driven fine-tuning and evaluation, developing the Generative Aesthetic Score (GAS) to predict real-world user engagement with generated images. We used it to select high-quality and diverse refinement datasets, enrich captions and evaluate model checkpoints. I also explored conditioning image generation models on visual, camera and contextual metadata, including personalisation, as well as techniques for mitigating bias and controlling generated content. This work resulted in six patent applications, several models deployed to production and one paper submission.
+
+- [How Dataset Quality and Caption Richness Shape Fine-Tuned Text-to-Image Models](https://www.shutterstock.com/blog/dataset-quality-caption-richness-text-to-image-models)
+- [Image Generation with Learned Supervision](https://patents.google.com/patent/US20250218061A1/en)
+- [Image Generation Using Organic Properties](https://patents.google.com/patent/US20250218062A1/en)
+- [Conditioned Image Generation](https://patents.google.com/patent/US20260112072A1/en)
+
+My earlier research in image generation explored GANs, neural style transfer and retrieval-guided image-to-image translation.
+
+- [Retrieval-Guided Unsupervised Multi-Domain Image-to-Image Translation (ACM MM 2020)](https://gombru.github.io/2020/08/20/retrieval_guided_I2I/)
+- [Selective Text Style Transfer (ICDAR 2019)](https://gombru.github.io/2019/05/14/text_style_transfer/)
+
+**Recommender Systems**  
+At Shutterstock, I developed a model router that acts as a recommender system for image generation models, selecting the most suitable model for a given generation request.
+
+Previously, I led the development of recommender systems for content personalisation and built the data, model training and evaluation infrastructure from scratch, processing hundreds of millions of data points to serve recommendations to hundreds of thousands of users. Two of the models I developed are **StyleRanker**, which learns a user's long-term visual style preferences to personalise search results across different creative projects, and **ContributorRanker**, which learns affinities between users and content contributors to make recommendations more relevant and diverse. I iterated on model development through A/B testing, with applications in personalised search and marketing.
+
+- [Learning Users’ Preferred Visual Styles in an Image Marketplace (ACM RecSys 2022)](https://doi.org/10.1145/3523227.3547382)
+- [StyleRanker: blog post, paper and presentation](https://gombru.github.io/2022/06/25/visual_styles_recsys/)
+- [Building Content Personalization at Shutterstock](https://www.shutterstock.com/blog/data-science-building-content-personalization)
+- [Media File Recommendations for a Search Engine (StyleRanker patent)](https://patents.google.com/patent/US12210565B2/en)
+- [User-Contributor Ranking and Matching in a Content Marketplace (ContributorRanker patent application)](https://patents.google.com/patent/US20240394730A1/en)
+
+**Content Moderation and Responsible AI**  
+I've worked on AI-based content moderation at Shutterstock, using vision-language models, language models and decision models to evaluate visual and textual content and support moderation decisions. My work in responsible generative AI also includes training image generation models with moderation labels to control the characteristics of their outputs, and developing methods to mitigate sensitive biases through balanced sampling, weighted training and dataset refinement.
+
+During my PhD, I researched multimodal hate speech detection, jointly analysing images and text, and helped create the MMHS150K dataset.
+
+- [Moderated Generative Image Model Training](https://patents.google.com/patent/US12711672B2/en)
+- [Balanced Generative Image Model Training (Debiasing)](https://patents.google.com/patent/US12106548B1/en)
+- [Balanced Generative Image Model Training (Dataset Refinement)](https://patents.google.com/patent/US20260127852A1/en)
+- [Exploring Hate Speech Detection in Multimodal Publications (WACV 2020)](https://gombru.github.io/2019/10/09/MMHS/)
+
 **Computer Vision and Video Understanding**  
-My earlier research and consultancy work covered image classification and tagging, object detection, semantic segmentation, scene text detection and video action recognition. Applications ranged from embedded face and hair segmentation to car detection in parking cameras and automatic sewer inspection.
+At Shutterstock, I've worked on video scene segmentation, object detection and object grouping, as well as image classification and tagging. At Huawei, I researched video action recognition and human behaviour analysis, training deep video models on large-scale datasets and computing clusters. During my PhD and at Eurecat and the Computer Vision Center, I connected academic research with practical applications, including a car detector embedded in a parking camera, face and hair segmentation for embedded devices, scene text understanding and the detection of defects in sewers for an automated inspection robot.
 
 - [FCN for Face and Hair Segmentation](https://gombru.github.io/2018/01/08/face_hair_segmentation/)
 - [TextFCN](https://github.com/gombru/TextFCN)
 - [COCO-Text Detection Competition](https://rrc.cvc.uab.es/?ch=5&com=evaluation&task=1)
+- [ARSI: An Aerial Robot for Sewer Inspection](https://eurecat.org/portfolio-items/aerial-robot-for-sewer-inspection/)
 - [Inferring Ingredients from Food Images](https://gombru.github.io/2017/07/19/inferring_ingredients/)
+- [Data Augmentation Benchmarking on CNN Training](https://gombru.github.io/2017/09/14/data_augmentation/)
 
 <div class="imgcap">
   <img src="/assets/facefcn/FaceFCN.gif" alt="Face and hair segmentation" style="height:150px; max-width:100%; object-fit:contain;">
