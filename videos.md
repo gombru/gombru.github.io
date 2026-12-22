@@ -2,7 +2,7 @@
 layout: page
 title: Videos
 permalink: /videos/
-order: 4
+order: 5
 ---
 
 ### Learning Users’ Preferred Visual Styles in an Image Marketplace - ACM RecSys 2022
