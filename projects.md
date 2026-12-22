@@ -9,9 +9,11 @@ order: 6
 
 **Personalised AI-generated podcasts**
 
-<div class="imgcap" style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px; align-items:center; background:#f6f7f9; padding:24px 12px; border-radius:12px;">
-  <a href="https://fivecents.app/" style="flex:0 1 210px; max-width:42%;"><img src="https://fivecents.app/screenshots/iphone/en/04-prompt.png?v=20260902-about-v2" alt="Create a personalised podcast on demand in Five Cents" style="display:block; width:100%; height:auto; border:0; border-radius:12px;"></a>
-  <a href="https://fivecents.app/" style="flex:0 1 210px; max-width:42%;"><img src="https://fivecents.app/screenshots/iphone/en/about-weekly.png?v=20260902-about-v3" alt="Browse weekly topics and news in Five Cents" style="display:block; width:100%; height:auto; border:0; border-radius:12px;"></a>
+<div class="imgcap" style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px; align-items:flex-start; background:#f6f7f9; padding:24px 12px; border-radius:12px;">
+  <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/04-prompt.png?v=20260902-about-v2" alt="Creating a personalised podcast in Five Cents" style="display:block; width:100%; height:auto; border:0; border-radius:12px;"></a>
+  <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/about-weekly.png?v=20260902-about-v3" alt="Weekly topics and news in Five Cents" style="display:block; width:100%; height:auto; border:0; border-radius:12px;"></a>
+  <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/about-travel-player.png?v=20260902-about-v5" alt="Travel guide and interactive Sri Lanka route in Five Cents" style="display:block; width:100%; height:auto; border:0; border-radius:12px;"></a>
+  <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/about-continuity.png?v=20260902-about-v3" alt="Podcast player with interactive continuations in Five Cents" style="display:block; width:100%; height:auto; border:0; border-radius:12px;"></a>
 </div>
 
 Five Cents is an app for iOS and Android that turns curiosity into short, personalised podcasts. Ask a question, explore a topic in the news or choose a travel destination, and the app creates an episode tailored to what you want to learn. You can also follow curated weekly news and topics, discover audio travel guides and continue exploring a subject with follow-up episodes.

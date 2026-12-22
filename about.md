@@ -185,9 +185,11 @@ At Shutterstock, I've worked on video scene segmentation, object detection and o
 **[Five Cents](https://fivecents.app/) · AI-powered podcasts**  
 I developed Five Cents, an app that turns questions, news and travel destinations into personalised, on-demand podcasts. Specialised agents interpret what listeners want to learn, research the topic, write and evaluate scripts, and generate audio. Listening signals and feedback help improve the agents and personalise future episodes. [How Five Cents works](https://fivecents.app/en/about).
 
-<div class="imgcap">
-  <a href="https://fivecents.app/"><img src="https://fivecents.app/screenshots/iphone/en/04-prompt.png?v=20260902-about-v2" alt="Creating a personalised podcast in Five Cents" style="width:180px; max-width:45%; height:auto;"></a>
-  <a href="https://fivecents.app/"><img src="https://fivecents.app/screenshots/iphone/en/about-weekly.png?v=20260902-about-v3" alt="Weekly topics and news in Five Cents" style="width:180px; max-width:45%; height:auto;"></a>
+<div class="imgcap" style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px; align-items:flex-start;">
+  <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/04-prompt.png?v=20260902-about-v2" alt="Creating a personalised podcast in Five Cents" style="display:block; width:100%; height:auto; border:0;"></a>
+  <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/about-weekly.png?v=20260902-about-v3" alt="Weekly topics and news in Five Cents" style="display:block; width:100%; height:auto; border:0;"></a>
+  <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/about-travel-player.png?v=20260902-about-v5" alt="Travel guide and interactive Sri Lanka route in Five Cents" style="display:block; width:100%; height:auto; border:0;"></a>
+  <a href="https://fivecents.app/" style="flex:0 1 calc(25% - 12px); min-width:min(130px, 44%); max-width:180px;"><img src="https://fivecents.app/screenshots/iphone/en/about-continuity.png?v=20260902-about-v3" alt="Podcast player with interactive continuations in Five Cents" style="display:block; width:100%; height:auto; border:0;"></a>
 </div>
 
 **[World Coworkings](https://worldcoworkings.com/) · A directory for remote workers**  
