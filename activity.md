@@ -2,7 +2,7 @@
 layout: page
 title: Activity
 permalink: /activity/
-order: 2
+order: 4
 ---
 
 ### Talk @ ACM RecSys 2022 in Seattle
